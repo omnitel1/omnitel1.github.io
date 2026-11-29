@@ -248,3 +248,111 @@ input[type="reset"]:active,
   background: linear-gradient(90deg, #39a88b, #b5f0d7);
   box-shadow: 0 0 12px rgba(142, 227, 195, 0.35);
 }
+
+.services .row.g-4.mt-3 > div > ul,
+.services .row.g-4.mt-3 > div > ol {
+  margin: 1rem 0 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid rgba(142, 227, 195, 0.2);
+  border-radius: 0.9rem;
+  background-color: rgba(20, 31, 38, 0.65);
+}
+
+.services .row.g-4.mt-3 > div > ul,
+.services .row.g-4.mt-3 > div > ol,
+.services .row.g-4.mt-3 > div > ul ul {
+  list-style: none;
+}
+
+.services .row.g-4.mt-3 > div > ul > li,
+.services .row.g-4.mt-3 > div > ol > li,
+.services .row.g-4.mt-3 > div > ul ul > li {
+  position: relative;
+  margin: 0.65rem 0;
+  padding-left: 2rem;
+  line-height: 1.65;
+}
+
+.services .row.g-4.mt-3 > div > ul {
+  padding-left: 1.5rem;
+}
+
+.services .row.g-4.mt-3 > div > ul > li::before {
+  content: "";
+  position: absolute;
+  top: 0.58em;
+  left: 0.15rem;
+  width: 0.65rem;
+  height: 0.65rem;
+  border: 2px solid #8ee3c3;
+  border-radius: 50%;
+  background-color: rgba(142, 227, 195, 0.2);
+}
+
+.services .row.g-4.mt-3 > div > ol {
+  counter-reset: service-step;
+}
+
+.services .row.g-4.mt-3 > div > ol > li {
+  counter-increment: service-step;
+}
+
+.services .row.g-4.mt-3 > div > ol > li::before {
+  content: counter(service-step, decimal-leading-zero);
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #f2b84b;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.services .row.g-4.mt-3 > div > ul ul {
+  margin: 0.65rem 0 0;
+  padding: 0.35rem 0 0.35rem 1rem;
+  border-left: 2px solid rgba(242, 184, 75, 0.6);
+  color: #d7cba9;
+}
+
+.services .row.g-4.mt-3 > div > ul ul > li {
+  margin: 0.4rem 0;
+  padding-left: 1.5rem;
+}
+
+.services .row.g-4.mt-3 > div > ul ul > li::before {
+  content: "◆";
+  position: absolute;
+  left: 0.1rem;
+  color: #f2b84b;
+  font-size: 0.7rem;
+}
+
+.services .services-table {
+  --bs-table-striped-bg: rgba(142, 227, 195, 0.08);
+  --bs-table-striped-color: #dcebe5;
+  --bs-table-hover-bg: rgba(242, 184, 75, 0.16);
+  --bs-table-hover-color: #fff3d6;
+}
+
+.services .services-table thead th {
+  padding: 1rem !important;
+  border-bottom: 3px solid #f2b84b;
+  background: linear-gradient(135deg, #176b5b, #214b4b);
+  color: #f3fff9;
+  font-family: var(--default-font);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.services .services-table tbody td {
+  padding: 1rem !important;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.services .services-table tbody tr {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
