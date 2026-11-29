@@ -132,19 +132,89 @@
                 <div class="row gy-4">
 
                   <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                    <label class="form-label" for="contact-first-name">Name</label>
+                    <input type="text" id="contact-first-name" name="name" class="form-control" autocomplete="given-name" required>
                   </div>
 
-                  <div class="col-md-6 ">
-                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                  <div class="col-md-6">
+                    <label class="form-label" for="contact-last-name">Last Name</label>
+                    <input type="text" id="contact-last-name" name="surname" class="form-control" autocomplete="family-name" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="contact-email">Email</label>
+                    <input type="email" id="contact-email" class="form-control" name="email" autocomplete="email" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="contact-phone">Phone</label>
+                    <input type="tel" id="contact-phone" class="form-control" name="phone" autocomplete="tel" required>
                   </div>
 
                   <div class="col-12">
-                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                    <label class="form-label" for="contact-address">Address</label>
+                    <input type="text" id="contact-address" class="form-control" name="address" autocomplete="street-address" required>
                   </div>
 
                   <div class="col-12">
-                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                    <fieldset>
+                      <legend class="h5">How do you rate the overall service quality?</legend>
+                      <div class="d-flex flex-wrap gap-3">
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-1" name="rating_service" value="1" required><label class="form-check-label" for="service-rating-1">1</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-2" name="rating_service" value="2"><label class="form-check-label" for="service-rating-2">2</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-3" name="rating_service" value="3"><label class="form-check-label" for="service-rating-3">3</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-4" name="rating_service" value="4"><label class="form-check-label" for="service-rating-4">4</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-5" name="rating_service" value="5"><label class="form-check-label" for="service-rating-5">5</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-6" name="rating_service" value="6"><label class="form-check-label" for="service-rating-6">6</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-7" name="rating_service" value="7"><label class="form-check-label" for="service-rating-7">7</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-8" name="rating_service" value="8"><label class="form-check-label" for="service-rating-8">8</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-9" name="rating_service" value="9"><label class="form-check-label" for="service-rating-9">9</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="service-rating-10" name="rating_service" value="10"><label class="form-check-label" for="service-rating-10">10</label></div>
+                      </div>
+                    </fieldset>
+                  </div>
+
+                  <div class="col-12">
+                    <fieldset>
+                      <legend class="h5">How do you rate the clarity of communication?</legend>
+                      <div class="d-flex flex-wrap gap-3">
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-1" name="rating_communication" value="1" required><label class="form-check-label" for="communication-rating-1">1</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-2" name="rating_communication" value="2"><label class="form-check-label" for="communication-rating-2">2</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-3" name="rating_communication" value="3"><label class="form-check-label" for="communication-rating-3">3</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-4" name="rating_communication" value="4"><label class="form-check-label" for="communication-rating-4">4</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-5" name="rating_communication" value="5"><label class="form-check-label" for="communication-rating-5">5</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-6" name="rating_communication" value="6"><label class="form-check-label" for="communication-rating-6">6</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-7" name="rating_communication" value="7"><label class="form-check-label" for="communication-rating-7">7</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-8" name="rating_communication" value="8"><label class="form-check-label" for="communication-rating-8">8</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-9" name="rating_communication" value="9"><label class="form-check-label" for="communication-rating-9">9</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="communication-rating-10" name="rating_communication" value="10"><label class="form-check-label" for="communication-rating-10">10</label></div>
+                      </div>
+                    </fieldset>
+                  </div>
+
+                  <div class="col-12">
+                    <fieldset>
+                      <legend class="h5">How likely are you to recommend our services?</legend>
+                      <div class="d-flex flex-wrap gap-3">
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-1" name="rating_recommendation" value="1" required><label class="form-check-label" for="recommendation-rating-1">1</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-2" name="rating_recommendation" value="2"><label class="form-check-label" for="recommendation-rating-2">2</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-3" name="rating_recommendation" value="3"><label class="form-check-label" for="recommendation-rating-3">3</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-4" name="rating_recommendation" value="4"><label class="form-check-label" for="recommendation-rating-4">4</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-5" name="rating_recommendation" value="5"><label class="form-check-label" for="recommendation-rating-5">5</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-6" name="rating_recommendation" value="6"><label class="form-check-label" for="recommendation-rating-6">6</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-7" name="rating_recommendation" value="7"><label class="form-check-label" for="recommendation-rating-7">7</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-8" name="rating_recommendation" value="8"><label class="form-check-label" for="recommendation-rating-8">8</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-9" name="rating_recommendation" value="9"><label class="form-check-label" for="recommendation-rating-9">9</label></div>
+                        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="recommendation-rating-10" name="rating_recommendation" value="10"><label class="form-check-label" for="recommendation-rating-10">10</label></div>
+                      </div>
+                    </fieldset>
+                  </div>
+
+                  <input type="hidden" name="subject" value="Contact form submission">
+
+                  <div class="col-12">
+                    <label class="form-label" for="contact-message">Message</label>
+                    <textarea id="contact-message" class="form-control" name="message" rows="4" placeholder="Additional information" required></textarea>
                   </div>
 
                   <div class="col-12 text-center">
@@ -157,6 +227,11 @@
 
                 </div>
               </form>
+
+              <section id="form-results" class="form-results" aria-labelledby="form-results-title" aria-live="polite" hidden>
+                <h4 id="form-results-title">Submitted Data</h4>
+                <dl class="form-results-list"></dl>
+              </section>
 
             </div>
           </div>
@@ -212,6 +287,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 

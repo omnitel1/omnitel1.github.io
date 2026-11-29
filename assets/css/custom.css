@@ -357,6 +357,98 @@ input[type="reset"]:active,
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
+.contact .contact-form form > .row {
+  --bs-gutter-y: 1.25rem;
+}
+
+.contact .contact-form .form-label {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: #dcebe5;
+  font-weight: 600;
+}
+
+.contact .contact-form fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid rgba(142, 227, 195, 0.22);
+  border-radius: 0.85rem;
+  background-color: rgba(9, 17, 22, 0.3);
+}
+
+.contact .contact-form fieldset legend {
+  float: none;
+  width: auto;
+  margin: 0 0 0.85rem;
+  color: #a9e8d2;
+  font-size: 1rem;
+}
+
+.contact .contact-form .form-check-inline {
+  margin: 0;
+}
+
+.contact .contact-form .form-check-label {
+  color: #dcebe5;
+}
+
+.form-results {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(142, 227, 195, 0.35);
+  border-radius: 0.9rem;
+  background: linear-gradient(135deg, rgba(142, 227, 195, 0.1), rgba(9, 17, 22, 0.75));
+}
+
+.form-results h4 {
+  margin-bottom: 1rem;
+  color: #8ee3c3;
+  font-family: var(--default-font);
+  font-size: 1.2rem;
+}
+
+.form-results-average {
+  margin-bottom: 1rem;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid #f2b84b;
+  border-radius: 0.35rem;
+  background-color: rgba(242, 184, 75, 0.1);
+  color: #f2d18a;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.form-results-list {
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.4fr) minmax(0, 1fr);
+  gap: 0.6rem 1rem;
+  margin: 0;
+}
+
+.form-results-list dt {
+  color: #b7c9c9;
+  font-weight: 700;
+}
+
+.form-results-list dd {
+  min-width: 0;
+  margin: 0;
+  color: #f3fff9;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.contact .contact-form .btn:disabled {
+  border-color: #667276;
+  background-color: #667276;
+  color: #c4cecf;
+  box-shadow: none;
+  cursor: not-allowed;
+  opacity: 0.65;
+  transform: none;
+}
+
 .skill-kanban.section {
   padding: 5.5rem 0 6rem;
   background: linear-gradient(180deg, rgba(20, 31, 38, 0.35), rgba(9, 17, 22, 0.7));
@@ -604,6 +696,15 @@ input[type="reset"]:active,
 }
 
 @media (max-width: 575px) {
+  .form-results-list {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+
+  .form-results-list dd {
+    margin-bottom: 0.65rem;
+  }
+
   .skill-player-stats {
     grid-template-columns: 1fr;
     gap: 0.5rem;
