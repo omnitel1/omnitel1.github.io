@@ -128,7 +128,7 @@
               <h3>Get In Touch</h3>
               <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
 
-              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200" novalidate>
                 <div class="row gy-4">
 
                   <div class="col-md-6">
@@ -148,7 +148,7 @@
 
                   <div class="col-md-6">
                     <label class="form-label" for="contact-phone">Phone</label>
-                    <input type="tel" id="contact-phone" class="form-control" name="phone" autocomplete="tel" required>
+                    <input type="tel" id="contact-phone" class="form-control" name="phone" autocomplete="tel" inputmode="numeric" maxlength="14" placeholder="+370 6xx xxxxx" required>
                   </div>
 
                   <div class="col-12">
@@ -223,6 +223,7 @@
                     <div class="sent-message">Your message has been sent. Thank you!</div>
 
                     <button type="submit" class="btn">Send Message</button>
+                    <button type="reset" class="btn btn-clear">Clear Form</button>
                   </div>
 
                 </div>
