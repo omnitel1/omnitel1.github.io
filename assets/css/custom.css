@@ -356,3 +356,274 @@ input[type="reset"]:active,
 .services .services-table tbody tr {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
+
+.skill-kanban.section {
+  padding: 5.5rem 0 6rem;
+  background: linear-gradient(180deg, rgba(20, 31, 38, 0.35), rgba(9, 17, 22, 0.7));
+}
+
+.skill-kanban .section-title {
+  padding-bottom: 2.5rem;
+}
+
+.skill-kanban .section-title p {
+  max-width: 42rem;
+}
+
+.skill-player-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 0 2.5rem;
+  padding: 1.25rem;
+  border: 1px solid rgba(142, 227, 195, 0.3);
+  border-radius: 1rem;
+  background: linear-gradient(120deg, rgba(142, 227, 195, 0.12), rgba(20, 31, 38, 0.9));
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.22);
+}
+
+.skill-player-stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+  border-left: 2px solid rgba(142, 227, 195, 0.45);
+}
+
+.skill-player-stat dt {
+  color: #b7c9c9;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.skill-player-stat dd {
+  margin: 0;
+  color: #e8f7f1;
+  font-family: var(--heading-font);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.skill-player-stat dd span {
+  color: #8ee3c3;
+  font-family: var(--default-font);
+  font-size: 0.9rem;
+}
+
+.skill-player-stat.xp-total {
+  border-left-color: #8ee3c3;
+}
+
+.skill-player-stat.xp-total dd {
+  color: #8ee3c3;
+}
+
+.skill-player-stat.rank {
+  border-left-color: #f2b84b;
+}
+
+.skill-player-stat.rank dd {
+  color: #f2d18a;
+}
+
+.skill-xp-progress {
+  margin: -1rem 0 2.5rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid rgba(142, 227, 195, 0.2);
+  border-radius: 0.85rem;
+  background-color: rgba(9, 17, 22, 0.72);
+}
+
+.skill-xp-progress-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  color: #dcebe5;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.skill-xp-progress-track {
+  height: 1rem;
+  padding: 2px;
+  overflow: hidden;
+  border: 1px solid rgba(142, 227, 195, 0.35);
+  border-radius: 999px;
+  background-color: #111b20;
+}
+
+.skill-xp-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #39a88b, #b5f0d7);
+  box-shadow: 0 0 12px rgba(142, 227, 195, 0.4);
+  transition: width 0.4s ease;
+}
+
+.skill-completion-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 0 2.5rem;
+}
+
+.skill-completion-stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid rgba(142, 227, 195, 0.2);
+  border-radius: 0.85rem;
+  background-color: rgba(20, 31, 38, 0.8);
+}
+
+.skill-completion-stat dt {
+  color: #b7c9c9;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.skill-completion-stat dd {
+  margin: 0;
+  color: #8ee3c3;
+  font-family: var(--heading-font);
+  font-size: 1.6rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.skill-completion-stat dd span {
+  margin-left: 0.1rem;
+  font-family: var(--default-font);
+  font-size: 0.95rem;
+}
+
+.skill-kanban-column {
+  height: 100%;
+  padding: 1.5rem;
+  border: 1px solid rgba(142, 227, 195, 0.2);
+  border-top: 4px solid #8ee3c3;
+  border-radius: 1rem;
+  background-color: rgba(20, 31, 38, 0.8);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.2);
+}
+
+.skill-kanban-column.learning {
+  border-top-color: #f2b84b;
+}
+
+.skill-kanban-column.completed {
+  border-top-color: #76c893;
+}
+
+.skill-kanban-column h3 {
+  margin: 0 0 1.25rem;
+  font-family: var(--default-font);
+  font-size: 1.25rem;
+}
+
+.skill-kanban-column.planned h3 {
+  color: #8ee3c3;
+}
+
+.skill-kanban-column.learning h3 {
+  color: #f2b84b;
+}
+
+.skill-kanban-column.completed h3 {
+  color: #76c893;
+}
+
+.skill-kanban-card {
+  margin-top: 1rem;
+  padding: 1.15rem;
+  border: 1px solid rgba(231, 242, 247, 0.12);
+  border-radius: 0.75rem;
+  background-color: rgba(9, 17, 22, 0.72);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-kanban-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(142, 227, 195, 0.5);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.skill-kanban-card h4 {
+  margin: 0 0 1rem;
+  color: #e8f7f1;
+  font-family: var(--default-font);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.skill-kanban-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.skill-kanban-status,
+.skill-kanban-xp {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.8rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.skill-kanban-status {
+  background-color: rgba(142, 227, 195, 0.12);
+  color: #8ee3c3;
+}
+
+.learning .skill-kanban-status {
+  background-color: rgba(242, 184, 75, 0.14);
+  color: #f2b84b;
+}
+
+.completed .skill-kanban-status {
+  background-color: rgba(118, 200, 147, 0.14);
+  color: #76c893;
+}
+
+.skill-kanban-xp {
+  border: 1px solid rgba(242, 184, 75, 0.35);
+  color: #f2d18a;
+  white-space: nowrap;
+}
+
+@media (max-width: 575px) {
+  .skill-player-stats {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .skill-completion-stats {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .skill-player-stat {
+    padding: 0.75rem;
+  }
+
+  .skill-xp-progress-label {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .skill-kanban-column {
+    padding: 1.1rem;
+  }
+}
